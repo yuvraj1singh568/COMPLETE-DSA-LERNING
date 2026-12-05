@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/2409-count-days-spent-together) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -535,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Data Stream
 |  |
 | ------- |
