@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting Sort
 |  |
 | ------- |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0088-merge-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
