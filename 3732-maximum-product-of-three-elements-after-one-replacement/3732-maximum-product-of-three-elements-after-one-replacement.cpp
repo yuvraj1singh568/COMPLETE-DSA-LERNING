@@ -1,19 +1,19 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        long long maxEl = 0;
-        long long secondMaxEl = 0;
-        
-        for (int i = 0; i < nums.size(); i++) {
-            long long val = abs((long long)nums[i]);
-            if (val > maxEl) {
+        int maxEl = INT_MIN;
+        int secondMaxEl = INT_MIN;
+
+        for(int i = 0; i < nums.size(); i++) {
+            if(abs(nums[i]) > maxEl) {
                 secondMaxEl = maxEl;
-                maxEl = val;
-            } else if (val > secondMaxEl) {
-                secondMaxEl = val;
+                maxEl = abs(nums[i]);
+            } 
+            else if(abs(nums[i]) > secondMaxEl) {
+                secondMaxEl = abs(nums[i]);
             }
         }
-        
-        return maxEl * secondMaxEl * 100000LL;
+
+        return 1LL * maxEl * secondMaxEl * 100000;
     }
 };
