@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0628-maximum-product-of-three-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -611,4 +612,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
