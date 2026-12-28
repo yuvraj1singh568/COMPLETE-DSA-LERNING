@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0179-largest-number) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0229-majority-element-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0037-sudoku-solver) |
 | [0085-maximal-rectangle](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1254-number-of-closed-islands) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -385,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0101-symmetric-tree) |
+| [0200-number-of-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0301-remove-invalid-parentheses) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -476,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
