@@ -354,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0543-diameter-of-binary-tree) |
+| [0785-is-graph-bipartite](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0785-is-graph-bipartite) |
 | [0938-range-sum-of-bst](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0938-range-sum-of-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1202-smallest-string-with-swaps) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0301-remove-invalid-parentheses) |
+| [0785-is-graph-bipartite](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0785-is-graph-bipartite) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1202-smallest-string-with-swaps) |
@@ -485,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0785-is-graph-bipartite) |
 | [1202-smallest-string-with-swaps](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -576,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0785-is-graph-bipartite](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0785-is-graph-bipartite) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -626,4 +630,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0319-bulb-switcher) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/yuvraj1singh568/COMPLETE-DSA-LERNING/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
